@@ -1,0 +1,2 @@
+<?php
+$groq_api_key = "TU_NUEVA_API_KEY";
